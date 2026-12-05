@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wunder des Kosmos – Eine Astronomie-Galerie</title>
+  <meta name="description" content="Eine Bildergalerie mit faszinierenden Aufnahmen der Astronomie: Nebel, Galaxien, Planeten und Finsternisse." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="starfield" aria-hidden="true">
+    <div class="stars stars-1"></div>
+    <div class="stars stars-2"></div>
+    <div class="stars stars-3"></div>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#top">
+        <span class="brand-icon">✦</span>
+        <span>Wunder des Kosmos</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#galerie">Galerie</a></li>
+        <li><a href="#fakten">Wissenswertes</a></li>
+        <li><a href="#ueber">Über</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Menü öffnen">☰</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-bg" style="background-image:url('images/nebula-carina.jpg')"></div>
+      <div class="hero-content container">
+        <p class="hero-kicker">Eine Reise durch das Universum</p>
+        <h1>Wunder des Kosmos</h1>
+        <p class="hero-sub">
+          Sterbende Sonnen, neue Sterne in Staubsäulen, Galaxien in Millionen Lichtjahren Entfernung –
+          entdecke echte Aufnahmen der modernen Astronomie.
+        </p>
+        <a class="btn" href="#galerie">Zur Galerie ↓</a>
+      </div>
+    </section>
+
+    <section class="section" id="galerie">
+      <div class="container">
+        <h2 class="section-title">Galerie</h2>
+        <p class="section-sub">Klicke auf ein Bild, um es groß zu betrachten.</p>
+
+        <div class="filters" role="tablist" aria-label="Galerie filtern">
+          <button class="filter active" data-filter="alle">Alle</button>
+          <button class="filter" data-filter="nebel">Nebel</button>
+          <button class="filter" data-filter="galaxie">Galaxien</button>
+          <button class="filter" data-filter="planet">Planeten &amp; Monde</button>
+          <button class="filter" data-filter="sonne">Sonne</button>
+        </div>
+
+        <div class="gallery" id="gallery">
+          <figure class="card" data-category="nebel">
+            <div class="card-img"><img src="images/nebula-carina.jpg" alt="Kosmische Klippen im Carina-Nebel, aufgenommen vom James-Webb-Weltraumteleskop" loading="lazy" /></div>
+            <figcaption>
+              <h3>Kosmische Klippen</h3>
+              <p>Der Rand der jungen Sternentstehungsregion NGC&nbsp;3324 im Carina-Nebel, in Infrarotlicht vom James-Webb-Weltraumteleskop aufgenommen (2022).</p>
+              <span class="credit">NASA, ESA, CSA, STScI</span>
+            </figcaption>
+          </figure>
+
+          <figure class="card" data-category="nebel">
+            <div class="card-img"><img src="images/pillars.jpg" alt="Säulen aus Gas und Staub, in denen Sterne geboren werden" loading="lazy" /></div>
+            <figcaption>
+              <h3>Berge der Schöpfung</h3>
+              <p>Turmhohge Säulen aus kühlem Gas und Staub, an ihren Spitzen von warmem Sternenlicht erhellt – Aufnahme des Spitzer-Weltraumteleskops.</p>
+              <span class="credit">NASA/JPL-Caltech</span>
+            </figcaption>
+          </figure>
+
+          <figure class="card" data-category="nebel">
+            <div class="card-img"><img src="images/orion.jpg" alt="Chaos im Herzen des Orionnebels" loading="lazy" /></div>
+            <figcaption>
+              <h3>Chaos im Orionnebel</h3>
+              <p>Spitzer und Hubble enthüllen gemeinsam, für welches Chaos „Sternenkinder“ in einer kosmischen Wolke rund 1.500 Lichtjahre entfernt sorgen.</p>
+              <span class="credit">NASA/JPL-Caltech</span>
+            </figcaption>
+          </figure>
+
+          <figure class="card" data-category="galaxie">
+            <div class="card-img"><img src="images/andromeda.jpg" alt="Die Andromedagalaxie M31" loading="lazy" /></div>
+            <figcaption>
+              <h3>Andromedagalaxie (M31)</h3>
+              <p>Die massereichste Galaxie der lokalen Gruppe – unsere Nachbarin in rund 2,5 Millionen Lichtjahren Entfernung, beobachtet vom Galaxy Evolution Explorer.</p>
+              <span class="credit">NASA/JPL-Caltech</span>
+            </figcaption>
+          </figure>
+
+          <figure class="card" data-category="galaxie">
+            <div class="card-img"><img src="images/milky-way.jpg" alt="Die Milchstraße mit Gas, Staub und geladenen Teilchen" loading="lazy" /></div>
+            <figcaption>
+              <h3>Unsere Milchstraße</h3>
+              <p>Ein dynamisches Porträt unserer eigenen Galaxie: ein Gewirr aus Gas, Staub und geladenen Teilchen, kartiert von der Planck-Mission der ESA.</p>
+              <span class="credit">ESA/NASA/JPL-Caltech</span>
+            </figcaption>
+          </figure>
+
+          <figure class="card" data-category="planet">
+            <div class="card-img"><img src="images/saturn.jpg" alt="Montage des Saturnsystems" loading="lazy" /></div>
+            <figcaption>
+              <h3>Das Saturnsystem</h3>
+              <p>Eine Montage des Ringplaneten und seiner Monde – ein kleines Sonnensystem für sich, aus dem Goldenen Zeitalter der Planetenforschung (1998).</p>
+              <span class="credit">NASA/JPL</span>
+            </figcaption>
+          </figure>
+
+          <figure class="card" data-category="planet">
+            <div class="card-img"><img src="images/moon.jpg" alt="Ein Supermondpair über dem Kennedy Space Center" loading="lazy" /></div>
+            <figcaption>
+              <h3>Super-Blutmond</h3>
+              <p>Ein „Super Blue Moon“ geht über dem Kennedy Space Center in Florida auf (19.&nbsp;August 2024) – der dritte Vollmond einer Saison mit vier Vollmonden.</p>
+              <span class="credit">NASA/Kim Shiflett</span>
+            </figcaption>
+          </figure>
+
+          <figure class="card" data-category="sonne">
+            <div class="card-img"><img src="images/eclipse.jpg" alt="Kompositaufnahme einer totalen Sonnenfinsternis mit Korona" loading="lazy" /></div>
+            <figcaption>
+              <h3>Totalität</h3>
+              <p>Ein Kompositbild der totalen Sonnenfinsternis vom 11.&nbsp;Juli 2010 über der Osterinsel – kombiniert mit einer Aufnahme der Sonnenkorona.</p>
+              <span class="credit">NASA/GSFC</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="fakten">
+      <div class="container">
+        <h2 class="section-title">Wissenswertes</h2>
+        <p class="section-sub">Zahlen, die die Größe des Alls erahnen lassen.</p>
+        <div class="facts">
+          <div class="fact"><span class="fact-number" data-count="13800000000">0</span><span class="fact-label">Jahre ist das Universum alt</span></div>
+          <div class="fact"><span class="fact-number" data-count="2000000000000">0</span><span class="fact-label">Galaxien schätzt man im beobachtbaren Universum</span></div>
+          <div class="fact"><span class="fact-number" data-count="2500000">0</span><span class="fact-label">Lichtjahre bis zur Andromedagalaxie</span></div>
+          <div class="fact"><span class="fact-number" data-count="300000">0</span><span class="fact-label">Kilometer pro Sekunde – die Lichtgeschwindigkeit</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="ueber">
+      <div class="container about">
+        <div class="about-text">
+          <h2 class="section-title">Über diese Seite</h2>
+          <p>
+            Diese Seite ist eine kleine Liebeserklärung an die Astronomie. Alle Bilder stammen aus dem
+            öffentlichen Bildarchiv der NASA und sind gemeinfrei bzw. dürfen mit Quellenangabe verwendet werden.
+          </p>
+          <p>
+            Ob Nebel, in denen Sterne geboren werden, oder Galaxien, deren Licht länger zu uns unterwegs war,
+            als es die Menschheit überhaupt gibt – jede Aufnahme ist ein Blick zurück in die Vergangenheit des Universums.
+          </p>
+          <a class="btn btn-outline" href="https://images.nasa.gov" target="_blank" rel="noopener">NASA-Bildarchiv besuchen →</a>
+        </div>
+        <div class="about-img">
+          <img src="images/orion.jpg" alt="Orionnebel" loading="lazy" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>✦ Wunder des Kosmos — Bilder: <a href="https://images.nasa.gov" target="_blank" rel="noopener">NASA Image Library</a></p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Bildansicht">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Schließen">×</button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Vorheriges Bild">‹</button>
+    <button class="lightbox-next" id="lightboxNext" aria-label="Nächstes Bild">›</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
